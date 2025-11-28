@@ -1,0 +1,53 @@
+{
+  "testuser": {
+    "password_hash": "e811b4c31a7a193589986d3992c37ba8d5f33e9323ec2f3b61227aa02afc5441",
+    "user_id": "1",
+    "last_login": "2025-11-21T05:29:38.571253Z",
+    "user_data": {
+      "Username": "Unity Test Player",
+      "LastLoginTime": "2025-11-21T05:29:38.571253Z"
+    }
+  },
+  "admin": {
+    "password_hash": "41a65557af4c9f5da46895354a3ff7316105d71beb05a25abd4aa6768fa461bb",
+    "user_id": "9f39cb1c-48d0-42eb-893c-3592457e427f",
+    "last_login": "2025-11-21T03:59:57.258431Z",
+    "created_time": "2025-11-21T03:59:27.793859Z",
+    "user_data": {
+      "Username": "admin",
+      "LastLoginTime": "2025-11-21T03:59:57.258431Z",
+      "DisplayName": "admin",
+      "Level": 1,
+      "Experience": 0,
+      "CreatedTime": "2025-11-21T03:59:27.793859Z"
+    }
+  },
+  "player1": {
+    "password_hash": "87c2d008789527a3477aefd2e3023e233f0af3e06c9227525b869133c2ed1528",
+    "user_id": "274bcd44-c547-422d-b1c7-89d9eb0ecb5b",
+    "last_login": "2025-11-21T03:59:27.793859Z",
+    "created_time": "2025-11-21T03:59:27.793859Z",
+    "user_data": {
+      "Username": "player1",
+      "LastLoginTime": "2025-11-21T03:59:27.793859Z",
+      "DisplayName": "player1",
+      "Level": 1,
+      "Experience": 0,
+      "CreatedTime": "2025-11-21T03:59:27.793859Z"
+    }
+  },
+  "test_1763697574": {
+    "password_hash": "b818dafb786f6180b47eb2d07cc9b4596c216473e354cd47c6c511d2859bc9f1",
+    "user_id": "0009d497-216c-49f2-842c-0cb6d206e7b6",
+    "last_login": "2025-11-21T03:59:38.946986Z",
+    "created_time": "2025-11-21T03:59:36.919837Z",
+    "user_data": {
+      "Username": "test_1763697574",
+      "LastLoginTime": "2025-11-21T03:59:43.002892Z",
+      "DisplayName": "Test Player",
+      "Level": 10,
+      "Experience": 1500,
+      "CreatedTime": "2025-11-21T03:59:36.919837Z"
+    }
+  }
+}
